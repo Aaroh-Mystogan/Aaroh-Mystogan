@@ -31,10 +31,33 @@ Open-source contributions:
 
 <img src="assets/h-payload.svg" alt="Band 04: Toolkit" width="100%">
 
-**Cloud:** AWS, Landing Zones, IAM, VPC, Terraform  
-**Systems:** Linux, PowerShell, Bash  
-**Languages:** Python, Java, C, C++, JavaScript  
-**Data and web:** MySQL, Firebase, HTML, CSS
+<details open>
+<summary><img src="assets/tab-cloud.svg" alt="Cloud"></summary>
+
+<img src="assets/chips-cloud.svg" alt="Cloud skills" width="100%">
+
+</details>
+
+<details>
+<summary><img src="assets/tab-systems.svg" alt="Systems"></summary>
+
+<img src="assets/chips-systems.svg" alt="Systems skills" width="100%">
+
+</details>
+
+<details>
+<summary><img src="assets/tab-languages.svg" alt="Languages"></summary>
+
+<img src="assets/chips-languages.svg" alt="Languages skills" width="100%">
+
+</details>
+
+<details>
+<summary><img src="assets/tab-data.svg" alt="Data and web"></summary>
+
+<img src="assets/chips-data.svg" alt="Data and web skills" width="100%">
+
+</details>
 
 <img src="assets/divider.svg" alt="" width="100%">
 
