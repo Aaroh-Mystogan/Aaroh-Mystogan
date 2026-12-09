@@ -40,14 +40,12 @@ Open-source contributions:
 
 <img src="assets/h-telemetry.svg" alt="Band 05: Aurora stats" width="100%">
 
-<img src="assets/telemetry.svg" alt="Stats as of Dec 2026: 2,000+ cloud migrations scoped, 2 AWS certifications, 458 contributions in the past year, 3 open-source pull requests" width="100%">
+<img src="https://raw.githubusercontent.com/Aaroh-Mystogan/Aaroh-Mystogan/output/telemetry.svg" alt="Stats: 2,000+ cloud migrations scoped, 2 AWS certifications, past-year contributions and open-source pull requests, updated daily" width="100%">
 
 <p align="center">
   <img height="165" src="https://streak-stats.demolab.com/?user=Aaroh-Mystogan&background=040B14&border=12303A&ring=3DFFA0&fire=3DFFA0&currStreakNum=F0FFF8&sideNums=F0FFF8&currStreakLabel=3DFFA0&sideLabels=A7D9D0&dates=A7D9D0&stroke=12303A" alt="GitHub streak stats">
   <img height="165" src="https://raw.githubusercontent.com/Aaroh-Mystogan/Aaroh-Mystogan/output/stats.svg" alt="GitHub stats card">
 </p>
-
-<p align="center"><img src="https://raw.githubusercontent.com/Aaroh-Mystogan/Aaroh-Mystogan/output/trophies.svg" alt="GitHub profile trophies" width="100%"></p>
 
 <img src="assets/divider.svg" alt="" width="100%">
 
