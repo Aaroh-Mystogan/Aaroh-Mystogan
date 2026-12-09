@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Aaroh Verma, MCS at UIUC, AWS Certified">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Courier New",monospace;white-space:pre}
+.s{fill:#9db6d9;animation:tw var(--d,4s) ease-in-out infinite;animation-delay:var(--l,0s)}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+.h{fill:#eaf2ff;font-size:22px;font-weight:700;letter-spacing:3px}
+.o{fill:#ff8a4d}.m{fill:#9db6d9;font-size:13px}.n{fill:#eaf2ff;font-size:34px;font-weight:700}
+.dot{fill:#ff8a4d;animation:pl 2s ease-in-out infinite}
+@keyframes pl{50%{opacity:.25}}
+.rk{fill:#ffb27a;font-size:13px}
+.fly{animation:fl 9s linear infinite}
+@keyframes fl{from{transform:translateX(-80px)}to{transform:translateX(980px)}}
+.p{fill:#ffb27a;font-size:13px}
+.shoot{fill:#eaf2ff;font-size:14px;animation:sh 7s linear infinite}
+@keyframes sh{0%{transform:translate(-120px,0);opacity:0}6%{opacity:1}22%{transform:translate(520px,150px);opacity:0}100%{transform:translate(520px,150px);opacity:0}}
+.drift{animation:dr 18s ease-in-out infinite alternate}
+@keyframes dr{from{transform:translateY(-6px)}to{transform:translateY(6px)}}
+.t1{fill:#eaf2ff;font-size:64px;font-weight:700;letter-spacing:2px}
+.t3{fill:#9db6d9;font-size:14px}
+.cur{fill:#ff8a4d;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.s,.dot,.fly,.shoot,.drift,.cur{animation:none}.shoot{opacity:0}.s{opacity:.7}}
+</style>
+<rect width="100%" height="100%" fill="#070b14"/>
+<rect x="0.5" y="0.5" width="999" height="319" fill="none" stroke="#1d2b45"/>
+<text class="s" x="294.0" y="266" font-size="13" style="--l:4.85s;--d:4.80s">.</text>
+<text class="s" x="579.6" y="308" font-size="13" style="--l:4.87s;--d:3.12s">.</text>
+<text class="s" x="882.0" y="210" font-size="13" style="--l:1.73s;--d:3.64s">+</text>
+<text class="s" x="252.0" y="14" font-size="13" style="--l:1.80s;--d:3.51s">+</text>
+<text class="s" x="630.0" y="56" font-size="13" style="--l:0.56s;--d:3.30s">.</text>
+<text class="s" x="50.4" y="42" font-size="13" style="--l:3.70s;--d:4.16s">*</text>
+<text class="s" x="277.2" y="280" font-size="13" style="--l:5.34s;--d:5.06s">*</text>
+<text class="s" x="210.0" y="280" font-size="13" style="--l:3.27s;--d:3.40s">.</text>
+<text class="s" x="100.8" y="294" font-size="13" style="--l:0.90s;--d:3.07s">·</text>
+<text class="s" x="966.0" y="280" font-size="13" style="--l:3.59s;--d:3.00s">+</text>
+<text class="s" x="554.4" y="70" font-size="13" style="--l:0.98s;--d:4.51s">*</text>
+<text class="s" x="294.0" y="280" font-size="13" style="--l:1.98s;--d:5.82s">'</text>
+<text class="s" x="302.4" y="70" font-size="13" style="--l:0.45s;--d:3.05s">.</text>
+<text class="s" x="714.0" y="70" font-size="13" style="--l:4.10s;--d:2.92s">'</text>
+<text class="s" x="848.4" y="210" font-size="13" style="--l:0.63s;--d:4.43s">*</text>
+<text class="s" x="361.2" y="28" font-size="13" style="--l:2.37s;--d:3.26s">·</text>
+<text class="s" x="579.6" y="56" font-size="13" style="--l:3.51s;--d:3.60s">.</text>
+<text class="s" x="394.8" y="56" font-size="13" style="--l:5.63s;--d:3.28s">.</text>
+<text class="s" x="890.4" y="294" font-size="13" style="--l:3.90s;--d:3.74s">+</text>
+<text class="s" x="428.4" y="42" font-size="13" style="--l:3.74s;--d:3.38s">.</text>
+<text class="s" x="613.2" y="266" font-size="13" style="--l:1.77s;--d:3.13s">'</text>
+<text class="s" x="655.2" y="98" font-size="13" style="--l:0.01s;--d:5.19s">·</text>
+<text class="s" x="42.0" y="182" font-size="13" style="--l:2.11s;--d:5.18s">*</text>
+<text class="s" x="201.6" y="28" font-size="13" style="--l:1.52s;--d:2.74s">+</text>
+<text class="s" x="856.8" y="308" font-size="13" style="--l:2.25s;--d:5.86s">.</text>
+<text class="s" x="268.8" y="42" font-size="13" style="--l:1.55s;--d:5.83s">.</text>
+<text class="s" x="268.8" y="14" font-size="13" style="--l:1.05s;--d:4.95s">·</text>
+<text class="s" x="344.4" y="294" font-size="13" style="--l:2.63s;--d:5.68s">'</text>
+<text class="s" x="705.6" y="70" font-size="13" style="--l:4.87s;--d:5.83s">'</text>
+<text class="s" x="714.0" y="280" font-size="13" style="--l:0.84s;--d:2.83s">.</text>
+<text class="s" x="529.2" y="280" font-size="13" style="--l:1.91s;--d:4.89s">·</text>
+<text class="s" x="663.6" y="126" font-size="13" style="--l:4.47s;--d:3.92s">.</text>
+<text class="s" x="924.0" y="196" font-size="13" style="--l:1.58s;--d:4.01s">*</text>
+<text class="s" x="772.8" y="266" font-size="13" style="--l:4.45s;--d:4.44s">.</text>
+<text class="s" x="890.4" y="266" font-size="13" style="--l:3.40s;--d:3.53s">*</text>
+<text class="s" x="848.4" y="70" font-size="13" style="--l:5.30s;--d:5.86s">'</text>
+<text class="s" x="571.2" y="294" font-size="13" style="--l:4.32s;--d:4.54s">'</text>
+<text class="s" x="890.4" y="126" font-size="13" style="--l:1.37s;--d:2.96s">.</text>
+<text class="s" x="50.4" y="140" font-size="13" style="--l:2.35s;--d:4.19s">.</text>
+<text class="s" x="33.6" y="182" font-size="13" style="--l:2.68s;--d:5.90s">.</text>
+<text class="s" x="394.8" y="56" font-size="13" style="--l:3.49s;--d:2.73s">.</text>
+<text class="s" x="512.4" y="294" font-size="13" style="--l:4.40s;--d:4.99s">.</text>
+<text class="s" x="117.6" y="308" font-size="13" style="--l:3.61s;--d:4.35s">+</text>
+<text class="s" x="915.6" y="280" font-size="13" style="--l:5.90s;--d:2.62s">'</text>
+<text class="s" x="16.8" y="224" font-size="13" style="--l:1.50s;--d:5.50s">*</text>
+<text class="s" x="134.4" y="28" font-size="13" style="--l:5.42s;--d:3.31s">*</text>
+<text class="s" x="898.8" y="266" font-size="13" style="--l:3.54s;--d:3.76s">·</text>
+<text class="s" x="537.6" y="56" font-size="13" style="--l:4.66s;--d:2.84s">·</text>
+<text class="s" x="655.2" y="266" font-size="13" style="--l:3.45s;--d:4.63s">*</text>
+<text class="s" x="982.8" y="252" font-size="13" style="--l:4.45s;--d:2.66s">.</text>
+<text class="s" x="67.2" y="70" font-size="13" style="--l:4.78s;--d:3.87s">.</text>
+<text class="s" x="638.4" y="112" font-size="13" style="--l:5.90s;--d:3.37s">*</text>
+<text class="s" x="840.0" y="252" font-size="13" style="--l:2.56s;--d:3.66s">.</text>
+<text class="s" x="546.0" y="56" font-size="13" style="--l:1.91s;--d:4.52s">*</text>
+<text class="s" x="621.6" y="98" font-size="13" style="--l:2.75s;--d:5.01s">.</text>
+<text class="s" x="58.8" y="266" font-size="13" style="--l:3.10s;--d:5.72s">'</text>
+<text class="s" x="772.8" y="266" font-size="13" style="--l:2.61s;--d:4.12s">*</text>
+<text class="s" x="336.0" y="28" font-size="13" style="--l:2.44s;--d:4.56s">'</text>
+<text class="s" x="932.4" y="28" font-size="13" style="--l:4.93s;--d:5.19s">.</text>
+<text class="s" x="478.8" y="280" font-size="13" style="--l:3.03s;--d:2.90s">·</text>
+<text class="s" x="982.8" y="252" font-size="13" style="--l:0.67s;--d:4.55s">·</text>
+<text class="s" x="680.4" y="112" font-size="13" style="--l:0.87s;--d:5.74s">.</text>
+<text class="s" x="193.2" y="84" font-size="13" style="--l:5.32s;--d:3.98s">'</text>
+<text class="s" x="554.4" y="84" font-size="13" style="--l:4.54s;--d:5.16s">+</text>
+<text class="s" x="126.0" y="308" font-size="13" style="--l:3.79s;--d:4.42s">*</text>
+<text class="s" x="151.2" y="280" font-size="13" style="--l:2.66s;--d:5.53s">·</text>
+<text class="s" x="646.8" y="140" font-size="13" style="--l:2.87s;--d:5.35s">*</text>
+<text class="s" x="546.0" y="28" font-size="13" style="--l:4.59s;--d:2.54s">'</text>
+<text class="s" x="369.6" y="14" font-size="13" style="--l:0.75s;--d:4.13s">·</text>
+<text class="s" x="991.2" y="28" font-size="13" style="--l:2.91s;--d:3.10s">.</text>
+<text class="s" x="789.6" y="266" font-size="13" style="--l:5.40s;--d:3.51s">'</text>
+<text class="s" x="184.8" y="280" font-size="13" style="--l:0.14s;--d:5.78s">*</text>
+<text class="s" x="798.0" y="42" font-size="13" style="--l:1.53s;--d:4.30s">+</text>
+<text class="s" x="84.0" y="84" font-size="13" style="--l:2.64s;--d:5.30s">·</text>
+<text class="s" x="571.2" y="42" font-size="13" style="--l:5.77s;--d:5.63s">.</text>
+<text class="s" x="537.6" y="294" font-size="13" style="--l:3.13s;--d:5.04s">.</text>
+<text class="s" x="33.6" y="168" font-size="13" style="--l:3.87s;--d:5.38s">·</text>
+<text class="s" x="109.2" y="84" font-size="13" style="--l:1.87s;--d:3.37s">'</text>
+<text class="s" x="898.8" y="42" font-size="13" style="--l:4.07s;--d:3.65s">·</text>
+<text class="s" x="546.0" y="308" font-size="13" style="--l:2.79s;--d:5.55s">.</text>
+<text class="s" x="33.6" y="182" font-size="13" style="--l:2.79s;--d:2.99s">'</text>
+<text class="s" x="856.8" y="266" font-size="13" style="--l:3.77s;--d:3.41s">'</text>
+<text class="s" x="226.8" y="14" font-size="13" style="--l:1.87s;--d:5.74s">*</text>
+<text class="s" x="974.4" y="182" font-size="13" style="--l:4.99s;--d:2.50s">.</text>
+<text class="s" x="168.0" y="294" font-size="13" style="--l:3.38s;--d:4.22s">'</text>
+<text class="s" x="378.0" y="42" font-size="13" style="--l:2.34s;--d:3.33s">*</text>
+<text class="s" x="226.8" y="56" font-size="13" style="--l:5.48s;--d:3.30s">.</text>
+<text class="s" x="504.0" y="84" font-size="13" style="--l:0.83s;--d:5.43s">·</text>
+<text class="s" x="529.2" y="84" font-size="13" style="--l:2.16s;--d:5.79s">*</text>
+<text class="s" x="33.6" y="196" font-size="13" style="--l:0.89s;--d:5.53s">.</text>
+<text class="s" x="512.4" y="56" font-size="13" style="--l:2.97s;--d:4.27s">.</text>
+<text class="s" x="344.4" y="42" font-size="13" style="--l:2.37s;--d:3.56s">+</text>
+<text class="s" x="907.2" y="308" font-size="13" style="--l:3.26s;--d:3.46s">*</text>
+<text class="s" x="16.8" y="252" font-size="13" style="--l:3.91s;--d:4.87s">.</text>
+<text class="s" x="907.2" y="14" font-size="13" style="--l:3.38s;--d:3.43s">·</text>
+<text class="s" x="100.8" y="42" font-size="13" style="--l:3.36s;--d:5.51s">'</text>
+<text class="s" x="327.6" y="56" font-size="13" style="--l:3.96s;--d:3.95s">.</text>
+<text class="s" x="588.0" y="28" font-size="13" style="--l:5.37s;--d:2.92s">.</text>
+<g class="drift">
+<text class="p" x="0" y="70" xml:space="preserve">                                                                                         *##****++=-                   </text>
+<text class="p" x="0" y="84" xml:space="preserve">                                                                                     *#%%%%%####**++=-:                </text>
+<text class="p" x="0" y="98" xml:space="preserve">                                                                                   #%%%%%%%%%%##***+==-:.==============</text>
+<text class="p" x="0" y="112" xml:space="preserve">                                                                                  %%%@@@@%%%%%###**++=--:.            =</text>
+<text class="p" x="0" y="126" xml:space="preserve">                                                                                 #%%@@@@%%%%%###***++=--:.          == </text>
+<text class="p" x="0" y="140" xml:space="preserve">                                                                                #%%%%%%%%%%%###***++==-::.       ===   </text>
+<text class="p" x="0" y="154" xml:space="preserve">                                                                              ==##%%%%%%%%####***++==--:..    ====     </text>
+<text class="p" x="0" y="168" xml:space="preserve">                                                                          ==== =*####%######***+++==--::. ====         </text>
+<text class="p" x="0" y="182" xml:space="preserve">                                                                        ===     **#######****+++===--=====             </text>
+<text class="p" x="0" y="196" xml:space="preserve">                                                                      ==        =+********++++=======..                </text>
+<text class="p" x="0" y="210" xml:space="preserve">                                                                     =           ==++++++=======-::..                  </text>
+<text class="p" x="0" y="224" xml:space="preserve">                                                                     =====================----:::..                    </text>
+<text class="p" x="0" y="238" xml:space="preserve">                                                                                   .::::::::::..                       </text>
+<text class="p" x="0" y="252" xml:space="preserve">                                                                                       ....                            </text>
+</g>
+<text class="shoot" x="0" y="30">- - - -*</text>
+<text class="t3" x="56" y="98">$ whoami</text>
+<text class="t1" x="52" y="172">AAROH VERMA</text>
+<text class="t3" x="56" y="214">MCS @ UIUC  ·  AWS Certified  ·  Urbana-Champaign, IL</text>
+<text class="cur" x="56" y="246">█</text>
+</svg>
