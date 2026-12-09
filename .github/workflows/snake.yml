@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate profile graphics
 
 on:
   schedule:
@@ -14,11 +14,16 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#ff8a4d&color_dots=#0d1117,#1d2b45,#2a3d63,#4a6590,#9db6d9
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#3dffa0&color_dots=#0d1117,#12303a,#1b4a55,#22e6c8,#7dffc8
+      - run: node .github/scripts/stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
