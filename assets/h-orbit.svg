@@ -1,63 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="ORBIT">
-<style>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="ORBIT"><style>
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Courier New",monospace;white-space:pre}
-.s{fill:#9db6d9;animation:tw var(--d,4s) ease-in-out infinite;animation-delay:var(--l,0s)}
+.s{fill:#a7d9d0;animation:tw var(--d,4s) ease-in-out infinite;animation-delay:var(--l,0s)}
 @keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
-.h{fill:#eaf2ff;font-size:22px;font-weight:700;letter-spacing:3px}
-.o{fill:#ff8a4d}.m{fill:#9db6d9;font-size:13px}.n{fill:#eaf2ff;font-size:34px;font-weight:700}
-.dot{fill:#ff8a4d;animation:pl 2s ease-in-out infinite}
+.h{fill:#f0fff8;font-size:22px;font-weight:700;letter-spacing:3px}
+.o{fill:#3dffa0}.m{fill:#a7d9d0;font-size:13px}.n{fill:#f0fff8;font-size:34px;font-weight:700}
+.dot{fill:#3dffa0;animation:pl 2s ease-in-out infinite}
 @keyframes pl{50%{opacity:.25}}
-.rk{fill:#ffb27a;font-size:13px}
+.rk{fill:#7dffc8;font-size:13px}
 .fly{animation:fl 9s linear infinite}
 @keyframes fl{from{transform:translateX(-80px)}to{transform:translateX(980px)}}
-.p{fill:#ffb27a;font-size:13px}
-.shoot{fill:#eaf2ff;font-size:14px;animation:sh 7s linear infinite}
+.p{fill:#7dffc8;font-size:13px}
+.shoot{fill:#f0fff8;font-size:14px;animation:sh 7s linear infinite}
 @keyframes sh{0%{transform:translate(-120px,0);opacity:0}6%{opacity:1}22%{transform:translate(520px,150px);opacity:0}100%{transform:translate(520px,150px);opacity:0}}
 .drift{animation:dr 18s ease-in-out infinite alternate}
 @keyframes dr{from{transform:translateY(-6px)}to{transform:translateY(6px)}}
-.t1{fill:#eaf2ff;font-size:64px;font-weight:700;letter-spacing:2px}
-.t3{fill:#9db6d9;font-size:14px}
-.cur{fill:#ff8a4d;animation:bl 1s steps(1) infinite}
+.t1{fill:#f0fff8;font-size:64px;font-weight:700;letter-spacing:2px}
+.t3{fill:#a7d9d0;font-size:14px}
+.cur{fill:#3dffa0;animation:bl 1s steps(1) infinite}
 @keyframes bl{50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.s,.dot,.fly,.shoot,.drift,.cur{animation:none}.shoot{opacity:0}.s{opacity:.7}}
-</style>
-<rect width="100%" height="100%" fill="#070b14"/>
-<text class="o" x="16" y="36" font-size="22">◆</text>
-<text class="m" x="44" y="22">SECTOR 06</text>
-<text class="h" x="44" y="46">ORBIT</text>
-<text class="s" x="885" y="30" font-size="12" style="--l:5.9s;--d:3.0s">*</text>
-<text class="s" x="492" y="40" font-size="12" style="--l:5.0s;--d:4.6s">.</text>
-<text class="s" x="727" y="35" font-size="12" style="--l:5.0s;--d:5.8s">·</text>
-<text class="s" x="626" y="50" font-size="12" style="--l:0.4s;--d:3.1s">.</text>
-<text class="s" x="579" y="41" font-size="12" style="--l:1.4s;--d:4.9s">.</text>
-<text class="s" x="723" y="50" font-size="12" style="--l:5.1s;--d:2.6s">·</text>
-<text class="s" x="847" y="17" font-size="12" style="--l:4.4s;--d:3.8s">.</text>
-<text class="s" x="884" y="46" font-size="12" style="--l:3.4s;--d:5.4s">+</text>
-<text class="s" x="815" y="12" font-size="12" style="--l:5.0s;--d:4.0s">*</text>
-<text class="s" x="743" y="40" font-size="12" style="--l:1.9s;--d:5.1s">*</text>
-<text class="s" x="545" y="37" font-size="12" style="--l:4.9s;--d:3.3s">.</text>
-<text class="s" x="883" y="14" font-size="12" style="--l:3.0s;--d:3.0s">.</text>
-<text class="s" x="720" y="43" font-size="12" style="--l:5.5s;--d:4.2s">*</text>
-<text class="s" x="818" y="49" font-size="12" style="--l:4.3s;--d:4.0s">+</text>
-<text class="s" x="631" y="35" font-size="12" style="--l:4.1s;--d:5.1s">·</text>
-<text class="s" x="478" y="22" font-size="12" style="--l:2.5s;--d:4.0s">+</text>
-<text class="s" x="805" y="21" font-size="12" style="--l:3.5s;--d:4.1s">*</text>
-<text class="s" x="484" y="16" font-size="12" style="--l:0.8s;--d:3.6s">*</text>
-<text class="s" x="783" y="35" font-size="12" style="--l:1.7s;--d:4.3s">*</text>
-<text class="s" x="830" y="35" font-size="12" style="--l:1.4s;--d:4.7s">+</text>
-<text class="s" x="566" y="17" font-size="12" style="--l:2.0s;--d:6.0s">·</text>
-<text class="s" x="653" y="20" font-size="12" style="--l:5.2s;--d:4.9s">.</text>
-<text class="s" x="528" y="30" font-size="12" style="--l:5.2s;--d:5.4s">.</text>
-<text class="s" x="621" y="24" font-size="12" style="--l:2.9s;--d:2.9s">.</text>
-<text class="s" x="646" y="13" font-size="12" style="--l:3.3s;--d:4.1s">.</text>
-<text class="s" x="526" y="37" font-size="12" style="--l:5.3s;--d:5.8s">·</text>
-<text class="s" x="850" y="28" font-size="12" style="--l:5.6s;--d:4.2s">+</text>
-<text class="s" x="557" y="11" font-size="12" style="--l:3.2s;--d:5.5s">+</text>
-<text class="s" x="566" y="24" font-size="12" style="--l:2.8s;--d:2.6s">·</text>
-<text class="s" x="786" y="49" font-size="12" style="--l:1.9s;--d:4.0s">.</text>
-<text class="s" x="791" y="29" font-size="12" style="--l:4.9s;--d:2.8s">+</text>
-<text class="s" x="631" y="28" font-size="12" style="--l:0.7s;--d:3.0s">.</text>
-<text class="s" x="483" y="13" font-size="12" style="--l:0.9s;--d:5.7s">.</text>
-<text class="s" x="394" y="22" font-size="12" style="--l:1.5s;--d:3.4s">+</text>
-<line x1="0" y1="55" x2="900" y2="55" stroke="#1d2b45"/>
-</svg>
+</style><rect width="100%" height="100%" fill="#040b14"/><text class="o" x="16" y="36" font-size="22">◆</text><text class="m" x="44" y="22">BAND 06</text><text class="h" x="44" y="46">CONTRIBUTIONS</text><text class="s" x="885" y="30" font-size="12" style="--l:5.9s;--d:3.0s">*</text><text class="s" x="492" y="40" font-size="12" style="--l:5.0s;--d:4.6s">.</text><text class="s" x="727" y="35" font-size="12" style="--l:5.0s;--d:5.8s">·</text><text class="s" x="626" y="50" font-size="12" style="--l:0.4s;--d:3.1s">.</text><text class="s" x="579" y="41" font-size="12" style="--l:1.4s;--d:4.9s">.</text><text class="s" x="723" y="50" font-size="12" style="--l:5.1s;--d:2.6s">·</text><text class="s" x="847" y="17" font-size="12" style="--l:4.4s;--d:3.8s">.</text><text class="s" x="884" y="46" font-size="12" style="--l:3.4s;--d:5.4s">+</text><text class="s" x="815" y="12" font-size="12" style="--l:5.0s;--d:4.0s">*</text><text class="s" x="743" y="40" font-size="12" style="--l:1.9s;--d:5.1s">*</text><text class="s" x="545" y="37" font-size="12" style="--l:4.9s;--d:3.3s">.</text><text class="s" x="883" y="14" font-size="12" style="--l:3.0s;--d:3.0s">.</text><text class="s" x="720" y="43" font-size="12" style="--l:5.5s;--d:4.2s">*</text><text class="s" x="818" y="49" font-size="12" style="--l:4.3s;--d:4.0s">+</text><text class="s" x="631" y="35" font-size="12" style="--l:4.1s;--d:5.1s">·</text><text class="s" x="478" y="22" font-size="12" style="--l:2.5s;--d:4.0s">+</text><text class="s" x="805" y="21" font-size="12" style="--l:3.5s;--d:4.1s">*</text><text class="s" x="484" y="16" font-size="12" style="--l:0.8s;--d:3.6s">*</text><text class="s" x="783" y="35" font-size="12" style="--l:1.7s;--d:4.3s">*</text><text class="s" x="830" y="35" font-size="12" style="--l:1.4s;--d:4.7s">+</text><text class="s" x="566" y="17" font-size="12" style="--l:2.0s;--d:6.0s">·</text><text class="s" x="653" y="20" font-size="12" style="--l:5.2s;--d:4.9s">.</text><text class="s" x="528" y="30" font-size="12" style="--l:5.2s;--d:5.4s">.</text><text class="s" x="621" y="24" font-size="12" style="--l:2.9s;--d:2.9s">.</text><text class="s" x="646" y="13" font-size="12" style="--l:3.3s;--d:4.1s">.</text><text class="s" x="526" y="37" font-size="12" style="--l:5.3s;--d:5.8s">·</text><text class="s" x="850" y="28" font-size="12" style="--l:5.6s;--d:4.2s">+</text><text class="s" x="557" y="11" font-size="12" style="--l:3.2s;--d:5.5s">+</text><text class="s" x="566" y="24" font-size="12" style="--l:2.8s;--d:2.6s">·</text><text class="s" x="786" y="49" font-size="12" style="--l:1.9s;--d:4.0s">.</text><text class="s" x="791" y="29" font-size="12" style="--l:4.9s;--d:2.8s">+</text><text class="s" x="631" y="28" font-size="12" style="--l:0.7s;--d:3.0s">.</text><text class="s" x="483" y="13" font-size="12" style="--l:0.9s;--d:5.7s">.</text><text class="s" x="394" y="22" font-size="12" style="--l:1.5s;--d:3.4s">+</text><line x1="0" y1="55" x2="900" y2="55" stroke="#12303a"/></svg>
