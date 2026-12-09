@@ -43,11 +43,8 @@ Open-source contributions:
 <img src="assets/telemetry.svg" alt="Telemetry as of Dec 2026: 2,000+ cloud migrations scoped, 2 AWS certifications, 458 contributions in the past year, 3 open-source pull requests" width="100%">
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aaroh-Mystogan&show_icons=true&include_all_commits=true&bg_color=070b14&title_color=ff8a4d&text_color=9db6d9&icon_color=ff8a4d&border_color=2a3d63&hide_border=false" alt="GitHub stats card">
   <img height="165" src="https://streak-stats.demolab.com/?user=Aaroh-Mystogan&background=070B14&border=2A3D63&ring=FF8A4D&fire=FF8A4D&currStreakNum=EAF2FF&sideNums=EAF2FF&currStreakLabel=FF8A4D&sideLabels=9DB6D9&dates=9DB6D9&stroke=2A3D63" alt="GitHub streak stats">
 </p>
-
-<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=Aaroh-Mystogan&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=12" alt="GitHub profile trophies"></p>
 
 <img src="assets/divider.svg" alt="" width="100%">
 
