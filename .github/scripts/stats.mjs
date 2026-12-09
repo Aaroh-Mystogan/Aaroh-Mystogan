@@ -4,9 +4,9 @@ const token=process.env.GITHUB_TOKEN;
 let d;
 if(process.env.MOCK){d={followers:{totalCount:12},repositories:{totalCount:18,nodes:[{stargazerCount:3},{stargazerCount:1}]},pullRequests:{totalCount:14},issues:{totalCount:5},contributionsCollection:{totalCommitContributions:310,totalPullRequestContributions:9,totalIssueContributions:2,totalRepositoriesWithContributedCommits:8,restrictedContributionsCount:40},createdAt:'2021-08-01T00:00:00Z'};d.contributionsCollection.contributionCalendar={totalContributions:458};d.osPrs={issueCount:4};}
 else{
-const q=`query($u:String!,$s:String!){user(login:$u){createdAt followers{totalCount} repositories(ownerAffiliations:OWNER,isFork:false,first:100){totalCount nodes{stargazerCount}} pullRequests{totalCount} issues{totalCount} contributionsCollection{totalCommitContributions totalPullRequestContributions totalIssueContributions totalRepositoriesWithContributedCommits restrictedContributionsCount contributionCalendar{totalContributions}}} osPrs:search(query:$s,type:ISSUE,first:1){issueCount}}`;
+const q=`query($u:String!,$s:String!){user(login:$u){createdAt followers{totalCount} repositories(ownerAffiliations:OWNER,isFork:false,first:100){totalCount nodes{stargazerCount}} pullRequests{totalCount} issues{totalCount} contributionsCollection{totalCommitContributions totalPullRequestContributions totalIssueContributions totalRepositoriesWithContributedCommits restrictedContributionsCount contributionCalendar{totalContributions}} osPrs:search(query:$s,type:ISSUE,first:1){issueCount}}}`;
 const r=await fetch('https://api.github.com/graphql',{method:'POST',headers:{Authorization:`bearer ${token}`,'Content-Type':'application/json'},body:JSON.stringify({query:q,variables:{u:user,s:`author:${user} type:pr -user:${user} is:public created:>=${new Date(Date.now()-365*864e5).toISOString().slice(0,10)}`}})});
-const j=await r.json(); if(!j.data) throw new Error(JSON.stringify(j)); d=j.data.user; d.osPrs=j.data.osPrs;}
+const j=await r.json(); if(!j.data) throw new Error(JSON.stringify(j)); d=j.data.user;}
 const stars=d.repositories.nodes.reduce((a,n)=>a+n.stargazerCount,0);
 const c=d.contributionsCollection;
 const commits=c.totalCommitContributions+c.restrictedContributionsCount;
@@ -23,7 +23,7 @@ let s=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBo
 rows.forEach(([k,v],i)=>{const y=66+i*20;s+=`<text class="k" x="24" y="${y}">› ${k}</text><text class="v" x="${W-24}" y="${y}" text-anchor="end">${v}</text>`});
 s+='</svg>';fs.mkdirSync('dist',{recursive:true});fs.writeFileSync('dist/stats.svg',s);
 // telemetry tile: refresh the two live numbers
-const year=c.contributionCalendar.totalContributions, osPrs=d.osPrs.issueCount;
+const year=c.contributionCalendar.totalContributions+c.restrictedContributionsCount, osPrs=d.osPrs.issueCount;
 let tel=fs.readFileSync('assets/telemetry.svg','utf8');
 tel=tel.replace(/(<text class="n" x="474" y="76">)[^<]*</,`$1${year}<`).replace(/(<text class="n" x="[0-9]+" y="76">)3</,`$1${osPrs}<`);
 fs.writeFileSync('dist/telemetry.svg',tel);
