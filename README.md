@@ -4,28 +4,32 @@
 
 <img src="assets/h-brief.svg" alt="Band 01: About" width="100%">
 
-I am a Master of Computer Science student at the University of Illinois Urbana-Champaign. Before this I spent two years in AWS cloud migration at Trianz, running discovery for 2,000+ migrations and building AWS Landing Zones that onboarded 1,000+ VMs.
+I am a **Master of Computer Science** student at the **University of Illinois Urbana-Champaign**. Before this I spent two years in AWS cloud migration at Trianz, running discovery for **2,000+ migrations** and building AWS Landing Zones that onboarded **1,000+ VMs**.
 
-I also build IoT hardware and mobile apps. A stroke-recovery glove I built won Best Paper at ICRAET 2023.
+I also build IoT hardware and mobile apps. A stroke-recovery glove I built won **Best Paper at ICRAET 2023**.
+
+```text
+$ cat highlights.txt
+2,000+      cloud migrations scoped
+1,000+      VMs onboarded via AWS Landing Zones
+Best Paper  ICRAET 2023
+```
 
 <img src="assets/divider.svg" alt="" width="100%">
 
 <img src="assets/h-crew.svg" alt="Band 02: Credentials" width="100%">
 
-- AWS Certified Solutions Architect – Associate
-- AWS Certified Cloud Practitioner
-- Best Paper Award, ICRAET 2023
-- B.Tech in Computer Science and Engineering, SRM Institute of Science and Technology (CGPA 9.09/10)
+<img src="assets/credentials.svg" alt="AWS Certified Solutions Architect – Associate; AWS Certified Cloud Practitioner; Best Paper Award, ICRAET 2023; B.Tech in Computer Science and Engineering, SRM Institute of Science and Technology (CGPA 9.09/10)" width="100%">
 
 <img src="assets/divider.svg" alt="" width="100%">
 
 <img src="assets/h-log.svg" alt="Band 03: Open source" width="100%">
 
-Open-source contributions:
-
-- [awslabs/social-messaging-agent-runtime-toolkit](https://github.com/awslabs/social-messaging-agent-runtime-toolkit): fix so a WhatsApp template listed without a status is treated as present on the account (#240)
-- [piskvorky/smart_open](https://github.com/piskvorky/smart_open): merged pull request
-- [aws/aws-sam-cli](https://github.com/aws/aws-sam-cli): open pull request
+| Project | Contribution | Status |
+| --- | --- | --- |
+| [awslabs/social-messaging-agent-runtime-toolkit](https://github.com/awslabs/social-messaging-agent-runtime-toolkit) | Fix so a WhatsApp template listed without a status is treated as present on the account (#240) | Pull request |
+| [piskvorky/smart_open](https://github.com/piskvorky/smart_open) | Pull request | **Merged** |
+| [aws/aws-sam-cli](https://github.com/aws/aws-sam-cli) | Pull request | **Open** |
 
 <img src="assets/divider.svg" alt="" width="100%">
 
@@ -66,8 +70,8 @@ Open-source contributions:
 <img src="https://raw.githubusercontent.com/Aaroh-Mystogan/Aaroh-Mystogan/output/telemetry.svg" alt="Stats: 2,000+ cloud migrations scoped, 2 AWS certifications, past-year contributions and open-source pull requests, updated daily" width="100%">
 
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com/?user=Aaroh-Mystogan&background=040B14&border=12303A&ring=3DFFA0&fire=3DFFA0&currStreakNum=F0FFF8&sideNums=F0FFF8&currStreakLabel=3DFFA0&sideLabels=A7D9D0&dates=A7D9D0&stroke=12303A" alt="GitHub streak stats">
-  <img height="165" src="https://raw.githubusercontent.com/Aaroh-Mystogan/Aaroh-Mystogan/output/stats.svg" alt="GitHub stats card">
+<img height="165" src="https://streak-stats.demolab.com/?user=Aaroh-Mystogan&background=040B14&border=12303A&ring=3DFFA0&fire=3DFFA0&currStreakNum=F0FFF8&sideNums=F0FFF8&currStreakLabel=3DFFA0&sideLabels=A7D9D0&dates=A7D9D0&stroke=12303A" alt="GitHub streak stats">
+<img height="165" src="https://raw.githubusercontent.com/Aaroh-Mystogan/Aaroh-Mystogan/output/stats.svg" alt="GitHub stats card">
 </p>
 
 <img src="assets/divider.svg" alt="" width="100%">
