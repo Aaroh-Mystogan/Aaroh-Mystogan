@@ -4,9 +4,9 @@ const token=process.env.GITHUB_TOKEN;
 let d;
 if(process.env.MOCK){d={followers:{totalCount:12},repositories:{totalCount:18,nodes:[{stargazerCount:3},{stargazerCount:1}]},pullRequests:{totalCount:14},issues:{totalCount:5},contributionsCollection:{totalCommitContributions:310,totalPullRequestContributions:9,totalIssueContributions:2,totalRepositoriesWithContributedCommits:8,restrictedContributionsCount:40},createdAt:'2021-08-01T00:00:00Z'};d.contributionsCollection.contributionCalendar={totalContributions:458};d.osPrs={issueCount:4};}
 else{
-const q=`query($u:String!,$s:String!){user(login:$u){createdAt followers{totalCount} repositories(ownerAffiliations:OWNER,isFork:false,first:100){totalCount nodes{stargazerCount}} pullRequests{totalCount} issues{totalCount} contributionsCollection{totalCommitContributions totalPullRequestContributions totalIssueContributions totalRepositoriesWithContributedCommits restrictedContributionsCount contributionCalendar{totalContributions}} osPrs:search(query:$s,type:ISSUE,first:1){issueCount}}}`;
+const q=`query($u:String!,$s:String!){user(login:$u){createdAt followers{totalCount} repositories(ownerAffiliations:OWNER,isFork:false,first:100){totalCount nodes{stargazerCount}} pullRequests{totalCount} issues{totalCount} contributionsCollection{totalCommitContributions totalPullRequestContributions totalIssueContributions totalRepositoriesWithContributedCommits restrictedContributionsCount contributionCalendar{totalContributions}}} osPrs:search(query:$s,type:ISSUE,first:1){issueCount}}`;
 const r=await fetch('https://api.github.com/graphql',{method:'POST',headers:{Authorization:`bearer ${token}`,'Content-Type':'application/json'},body:JSON.stringify({query:q,variables:{u:user,s:`author:${user} type:pr -user:${user} is:public created:>=${new Date(Date.now()-365*864e5).toISOString().slice(0,10)}`}})});
-const j=await r.json(); if(!j.data) throw new Error(JSON.stringify(j)); d=j.data.user;}
+const j=await r.json(); if(!j.data) throw new Error(JSON.stringify(j)); d=j.data.user; d.osPrs=j.data.osPrs;}
 const stars=d.repositories.nodes.reduce((a,n)=>a+n.stargazerCount,0);
 const c=d.contributionsCollection;
 const commits=c.totalCommitContributions+c.restrictedContributionsCount;
