@@ -23,7 +23,8 @@ let s=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBo
 rows.forEach(([k,v],i)=>{const y=66+i*20;s+=`<text class="k" x="24" y="${y}">› ${k}</text><text class="v" x="${W-24}" y="${y}" text-anchor="end">${v}</text>`});
 s+='</svg>';fs.mkdirSync('dist',{recursive:true});fs.writeFileSync('dist/stats.svg',s);
 // telemetry tile: refresh the two live numbers
-const year=c.contributionCalendar.totalContributions+c.restrictedContributionsCount, osPrs=d.osPrs.issueCount;
+let year=c.contributionCalendar.totalContributions+c.restrictedContributionsCount; const osPrs=d.osPrs.issueCount;
+try{const h=await (await fetch(`https://github.com/users/${user}/contributions`)).text();const m=h.match(/([\d,]+)\s+contributions\s+in\s+the\s+last\s+year/);if(m)year=Number(m[1].replace(/,/g,''));}catch(e){console.log('profile count unavailable',e.message)}
 let tel=fs.readFileSync('assets/telemetry.svg','utf8');
 tel=tel.replace(/(<text class="n" x="474" y="76">)[^<]*</,`$1${year}<`).replace(/(<text class="n" x="[0-9]+" y="76">)3</,`$1${osPrs}<`);
 fs.writeFileSync('dist/telemetry.svg',tel);
