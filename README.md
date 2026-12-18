@@ -25,11 +25,12 @@ Best Paper  ICRAET 2023
 
 <img src="assets/h-log.svg" alt="Band 03: Open source" width="100%">
 
-| Project | Contribution | Status |
-| --- | --- | --- |
-| [awslabs/social-messaging-agent-runtime-toolkit](https://github.com/awslabs/social-messaging-agent-runtime-toolkit) | Fix so a WhatsApp template listed without a status is treated as present on the account (#240) | Pull request |
-| [piskvorky/smart_open](https://github.com/piskvorky/smart_open) | Pull request | **Merged** |
-| [aws/aws-sam-cli](https://github.com/aws/aws-sam-cli) | Pull request | **Open** |
+| Project | PR | Contribution | Status |
+| --- | --- | --- | --- |
+| [awslabs/social-messaging-agent-runtime-toolkit](https://github.com/awslabs/social-messaging-agent-runtime-toolkit) | [#319](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/319) | Fix so a WhatsApp template listed without a status is treated as present on the account (#240) | Open |
+| [awslabs/social-messaging-agent-runtime-toolkit](https://github.com/awslabs/social-messaging-agent-runtime-toolkit) | [#320](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/320) | Fix so Delete all conversations in the admin console reads every page and reports failures (#32) | Open |
+| [piskvorky/smart_open](https://github.com/piskvorky/smart_open) | [#1022](https://github.com/piskvorky/smart_open/pull/1022) | Clear error for S3 URIs that have no key | **Merged** |
+| [aws/aws-sam-cli](https://github.com/aws/aws-sam-cli) | [#9476](https://github.com/aws/aws-sam-cli/pull/9476) | Add CORS headers to HTTP API authorizer failure responses (#9087) | **Open** |
 
 <img src="assets/divider.svg" alt="" width="100%">
 
